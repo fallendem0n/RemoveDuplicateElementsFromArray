@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\Users\husey\source\repos\RemoveDuplicateElementsFromArray\main.cpp(12,9): error C2660: 'std::vector<int,std::allocator<int>>::pop_back': işlev 1 bağımsız değişken almıyor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(1748,23):
+      'std::vector<int,std::allocator<int>>::pop_back' bildirimine bakın
+      C:\Users\husey\source\repos\RemoveDuplicateElementsFromArray\main.cpp(12,9):
+      '(int)' bağımsız değişken listesi eşlenmeye çalışılırken
+  
+C:\Users\husey\source\repos\RemoveDuplicateElementsFromArray\main.cpp(6,12): error C1075: '{': eşleşen hiçbir belirteç bulunamadı
